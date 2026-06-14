@@ -1,0 +1,22 @@
+﻿# Ignore root documents and images outside the folders
+/*.txt
+/*.pdf
+/*.png
+/*.jpg
+/*.jpeg
+/*.bmp
+/*.gif
+
+# Ignore IDE and build artifacts
+.vs/
+**/bin/
+**/obj/
+CryptoFrontend/node_modules/
+node_modules/
+/dist/
+/build/
+.vite/
+
+# Ignore local env files
+.env
+.env.*
